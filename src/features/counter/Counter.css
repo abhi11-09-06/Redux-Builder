@@ -1,0 +1,79 @@
+.counter-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background-color: #fdfdfd;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.counter-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.counter-display {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #1a73e8;
+}
+
+.button-group {
+  margin-bottom: 20px;
+}
+
+.button-group button {
+  font-size: 1rem;
+  margin: 0 10px;
+  padding: 10px 20px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 80px;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.input-group button {
+  background-color: #34a853;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.status {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.status.loading {
+  color: orange;
+}
+
+.status.succeeded {
+  color: green;
+}
+
+.status.failed {
+  color: red;
+}
